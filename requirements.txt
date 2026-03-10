@@ -1,0 +1,10 @@
+playwright
+fastapi
+uvicorn
+openai
+pandas
+sqlalchemy
+python-dotenv
+requests
+beautifulsoup4
+schedule
